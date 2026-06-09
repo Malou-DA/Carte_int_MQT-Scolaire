@@ -1,0 +1,2698 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2d3f56c00f36568201193b3b8f701f47 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2d3f56c00f36568201193b3b8f701f47" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2d3f56c00f36568201193b3b8f701f47 = L.map(
+                "map_2d3f56c00f36568201193b3b8f701f47",
+                {
+                    center: [14.64, -61.02],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_98143eda75dd9470084d68f510bfae5c = L.circleMarker(
+                [14.43344414, -60.88175066],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_36c1f246ace15a3bed4bb502e82d5467 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3bb8a248d838d3abe9def689a809cf26 = $(`<div id="html_3bb8a248d838d3abe9def689a809cf26" style="width: 100.0%; height: 100.0%;">Sainte Anne - Gare Routiere</div>`)[0];
+                popup_36c1f246ace15a3bed4bb502e82d5467.setContent(html_3bb8a248d838d3abe9def689a809cf26);
+            
+        
+
+        circle_marker_98143eda75dd9470084d68f510bfae5c.bindPopup(popup_36c1f246ace15a3bed4bb502e82d5467)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_40358a0888b62c358a9917b9ecdde096 = L.circleMarker(
+                [14.462233, -61.066518],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_c4c3bb9b235b5d1385a6d8018b6e6ab5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb4ce82280e437c37f978074e39e9f76 = $(`<div id="html_bb4ce82280e437c37f978074e39e9f76" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - Degras</div>`)[0];
+                popup_c4c3bb9b235b5d1385a6d8018b6e6ab5.setContent(html_bb4ce82280e437c37f978074e39e9f76);
+            
+        
+
+        circle_marker_40358a0888b62c358a9917b9ecdde096.bindPopup(popup_c4c3bb9b235b5d1385a6d8018b6e6ab5)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_7cdfb497be630450f910c52c43fe2802 = L.circleMarker(
+                [14.481519, -61.078062],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_e47dcb172452e6502575232c082b5386 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5018bdbb06e86904ad7bc8a974fa1ddd = $(`<div id="html_5018bdbb06e86904ad7bc8a974fa1ddd" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - Bas Morne Sud</div>`)[0];
+                popup_e47dcb172452e6502575232c082b5386.setContent(html_5018bdbb06e86904ad7bc8a974fa1ddd);
+            
+        
+
+        circle_marker_7cdfb497be630450f910c52c43fe2802.bindPopup(popup_e47dcb172452e6502575232c082b5386)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_1909eeeab8a879a48b119a3d4e532b80 = L.circleMarker(
+                [14.48783, -61.079135],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_20cc8989c3e300b36b1d405c6ac33e47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_335298a0ea025086748eec581d02eb6a = $(`<div id="html_335298a0ea025086748eec581d02eb6a" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - Anse Chaudiere</div>`)[0];
+                popup_20cc8989c3e300b36b1d405c6ac33e47.setContent(html_335298a0ea025086748eec581d02eb6a);
+            
+        
+
+        circle_marker_1909eeeab8a879a48b119a3d4e532b80.bindPopup(popup_20cc8989c3e300b36b1d405c6ac33e47)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_35f23ebebce491c367a7b1bdc21f1263 = L.circleMarker(
+                [14.48844674, -61.05640761],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_667fda13978bf3881ba6e4f4e0d47341 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50e59fb1cb92d2383801aa31eac4e138 = $(`<div id="html_50e59fb1cb92d2383801aa31eac4e138" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - Entree Fond Fleury</div>`)[0];
+                popup_667fda13978bf3881ba6e4f4e0d47341.setContent(html_50e59fb1cb92d2383801aa31eac4e138);
+            
+        
+
+        circle_marker_35f23ebebce491c367a7b1bdc21f1263.bindPopup(popup_667fda13978bf3881ba6e4f4e0d47341)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_adad11d099f61c2e4a6ce8a2d4b358da = L.circleMarker(
+                [14.490344, -61.079575],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_7d969064ed13ace9240b11aacab4dfd2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2541214ebf3e368f345780ad96871837 = $(`<div id="html_2541214ebf3e368f345780ad96871837" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - Ecole Primaire Jacques Lucea</div>`)[0];
+                popup_7d969064ed13ace9240b11aacab4dfd2.setContent(html_2541214ebf3e368f345780ad96871837);
+            
+        
+
+        circle_marker_adad11d099f61c2e4a6ce8a2d4b358da.bindPopup(popup_7d969064ed13ace9240b11aacab4dfd2)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_5504f88402a564ba575ca0550cbdad1f = L.circleMarker(
+                [14.524661, -61.075632],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_903f72083434e466bcd07638b8e6e64e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eef9573aadf874da739682f28390793a = $(`<div id="html_eef9573aadf874da739682f28390793a" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - Ecole Maternelle de Gallochat</div>`)[0];
+                popup_903f72083434e466bcd07638b8e6e64e.setContent(html_eef9573aadf874da739682f28390793a);
+            
+        
+
+        circle_marker_5504f88402a564ba575ca0550cbdad1f.bindPopup(popup_903f72083434e466bcd07638b8e6e64e)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_d7a4b2a23d1da5499b62a06c747c3ad6 = L.circleMarker(
+                [14.49197253, -61.07753768],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_75eefa5de6b7353f9e6c5c6984b39aca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8755e2d72a8fe4e2b56eb21a23d0893e = $(`<div id="html_8755e2d72a8fe4e2b56eb21a23d0893e" style="width: 100.0%; height: 100.0%;">Les Anses d'Arlet - College Alexandre STELLIO</div>`)[0];
+                popup_75eefa5de6b7353f9e6c5c6984b39aca.setContent(html_8755e2d72a8fe4e2b56eb21a23d0893e);
+            
+        
+
+        circle_marker_d7a4b2a23d1da5499b62a06c747c3ad6.bindPopup(popup_75eefa5de6b7353f9e6c5c6984b39aca)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_4b60e79bd1da4893b0499ed0c64bf39e = L.circleMarker(
+                [14.57551198, -60.97280894],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_37b744fe23011221902bc9b0328b4d29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7443c84ff3a4cf20117c057f21687c1d = $(`<div id="html_7443c84ff3a4cf20117c057f21687c1d" style="width: 100.0%; height: 100.0%;">Ducos - Gare Routiere</div>`)[0];
+                popup_37b744fe23011221902bc9b0328b4d29.setContent(html_7443c84ff3a4cf20117c057f21687c1d);
+            
+        
+
+        circle_marker_4b60e79bd1da4893b0499ed0c64bf39e.bindPopup(popup_37b744fe23011221902bc9b0328b4d29)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_ed13401149d2d236c6af2680b77f0317 = L.circleMarker(
+                [14.6140483, -60.90334712],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_c4f887f09bb1803b54878f9685e942c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ee1e46f52cc8908b0cc5f44bc7d5cce = $(`<div id="html_2ee1e46f52cc8908b0cc5f44bc7d5cce" style="width: 100.0%; height: 100.0%;">Le Francois - Gare Routiere</div>`)[0];
+                popup_c4f887f09bb1803b54878f9685e942c8.setContent(html_2ee1e46f52cc8908b0cc5f44bc7d5cce);
+            
+        
+
+        circle_marker_ed13401149d2d236c6af2680b77f0317.bindPopup(popup_c4f887f09bb1803b54878f9685e942c8)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_52d27c0bce1af351f0c51eee48a01d35 = L.circleMarker(
+                [14.54506142, -60.84295011],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_4550d727102e49885c07066d100f5649 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_caaa3acbd17ff1ac45bcf7cc4b6822fe = $(`<div id="html_caaa3acbd17ff1ac45bcf7cc4b6822fe" style="width: 100.0%; height: 100.0%;">Le Vauclin - Gare Routiere TRS</div>`)[0];
+                popup_4550d727102e49885c07066d100f5649.setContent(html_caaa3acbd17ff1ac45bcf7cc4b6822fe);
+            
+        
+
+        circle_marker_52d27c0bce1af351f0c51eee48a01d35.bindPopup(popup_4550d727102e49885c07066d100f5649)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_e57362d0414133c5a626b2810bbb5369 = L.circleMarker(
+                [14.47091192, -60.87914612],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_684d8d75af55fc0d2eda5c76362f6558 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ed26c1b58139ebe482b74885036c441 = $(`<div id="html_6ed26c1b58139ebe482b74885036c441" style="width: 100.0%; height: 100.0%;">LE MARIN - Gare Routiere</div>`)[0];
+                popup_684d8d75af55fc0d2eda5c76362f6558.setContent(html_6ed26c1b58139ebe482b74885036c441);
+            
+        
+
+        circle_marker_e57362d0414133c5a626b2810bbb5369.bindPopup(popup_684d8d75af55fc0d2eda5c76362f6558)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_55afce548aaf0c6c3e0a464517a406d6 = L.circleMarker(
+                [14.48611889, -60.90401643],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_a99dba81254bfe58f302ead2c1d61917 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e958029230fbbb00f5f0b8e0553620d = $(`<div id="html_9e958029230fbbb00f5f0b8e0553620d" style="width: 100.0%; height: 100.0%;">Riviere Pilote - Gare Routiere</div>`)[0];
+                popup_a99dba81254bfe58f302ead2c1d61917.setContent(html_9e958029230fbbb00f5f0b8e0553620d);
+            
+        
+
+        circle_marker_55afce548aaf0c6c3e0a464517a406d6.bindPopup(popup_a99dba81254bfe58f302ead2c1d61917)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_df0c93f3270d3ebf1e3c58924a8ea1f9 = L.circleMarker(
+                [14.46926832, -60.92229292],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_fd50262ec68319addd8661e0da15b7b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a8dcb1762a4b4a00f072b4a34a5823d = $(`<div id="html_3a8dcb1762a4b4a00f072b4a34a5823d" style="width: 100.0%; height: 100.0%;">Sainte Luce - Gare Routiere</div>`)[0];
+                popup_fd50262ec68319addd8661e0da15b7b2.setContent(html_3a8dcb1762a4b4a00f072b4a34a5823d);
+            
+        
+
+        circle_marker_df0c93f3270d3ebf1e3c58924a8ea1f9.bindPopup(popup_fd50262ec68319addd8661e0da15b7b2)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_f238f5eddc8bdf11d8bb80c9798e0983 = L.circleMarker(
+                [0.0, 0.0],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_e4bda0288beff599e15c3eb36ed7b48c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76125135a19b2fff10f802bcc57cc183 = $(`<div id="html_76125135a19b2fff10f802bcc57cc183" style="width: 100.0%; height: 100.0%;">RIVIERE SALEE - Gare Routiere</div>`)[0];
+                popup_e4bda0288beff599e15c3eb36ed7b48c.setContent(html_76125135a19b2fff10f802bcc57cc183);
+            
+        
+
+        circle_marker_f238f5eddc8bdf11d8bb80c9798e0983.bindPopup(popup_e4bda0288beff599e15c3eb36ed7b48c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_84388b90c3d113e38eeac3d8ac623f78 = L.circleMarker(
+                [14.47256335, -60.86893231],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_9ec3c6e2ed527616a63f6178a8e8cbd0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3441c59739a86ed5895980a6c76efd2d = $(`<div id="html_3441c59739a86ed5895980a6c76efd2d" style="width: 100.0%; height: 100.0%;">Le Marin - Ecole Plateau du Fort MARIN</div>`)[0];
+                popup_9ec3c6e2ed527616a63f6178a8e8cbd0.setContent(html_3441c59739a86ed5895980a6c76efd2d);
+            
+        
+
+        circle_marker_84388b90c3d113e38eeac3d8ac623f78.bindPopup(popup_9ec3c6e2ed527616a63f6178a8e8cbd0)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_aababc606fff44de7dc963ad976b701a = L.circleMarker(
+                [14.47994559, -60.84439747],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_a1cf44a42697da7fe5ecd475b92de081 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4da78a3b025aa35dad51ac5fbcda8ad8 = $(`<div id="html_4da78a3b025aa35dad51ac5fbcda8ad8" style="width: 100.0%; height: 100.0%;">Le Marin - Ecole Cap Marin</div>`)[0];
+                popup_a1cf44a42697da7fe5ecd475b92de081.setContent(html_4da78a3b025aa35dad51ac5fbcda8ad8);
+            
+        
+
+        circle_marker_aababc606fff44de7dc963ad976b701a.bindPopup(popup_a1cf44a42697da7fe5ecd475b92de081)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_10b0375a2767e805471aa32862e0a4f8 = L.circleMarker(
+                [14.501894, -60.864317],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_19b9b2b65f9b4e00ac4bc2a47f7243d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18d1d1b221a2f2ef2136d70b8a187f9a = $(`<div id="html_18d1d1b221a2f2ef2136d70b8a187f9a" style="width: 100.0%; height: 100.0%;">Le Marin - Ecole du Perou</div>`)[0];
+                popup_19b9b2b65f9b4e00ac4bc2a47f7243d3.setContent(html_18d1d1b221a2f2ef2136d70b8a187f9a);
+            
+        
+
+        circle_marker_10b0375a2767e805471aa32862e0a4f8.bindPopup(popup_19b9b2b65f9b4e00ac4bc2a47f7243d3)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_75e0cb62f7670b83745085267b128431 = L.circleMarker(
+                [14.472269, -60.868721],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_f53daf27f59ba0818342f243f8ebac18 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ffb58c934915afb5dc9ad99d6ce74fb = $(`<div id="html_0ffb58c934915afb5dc9ad99d6ce74fb" style="width: 100.0%; height: 100.0%;">Le Marin - Ecole Primaire Mixte A_B_ et Maternelle</div>`)[0];
+                popup_f53daf27f59ba0818342f243f8ebac18.setContent(html_0ffb58c934915afb5dc9ad99d6ce74fb);
+            
+        
+
+        circle_marker_75e0cb62f7670b83745085267b128431.bindPopup(popup_f53daf27f59ba0818342f243f8ebac18)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_7ba646ba843632dd51340363bb9a69b9 = L.circleMarker(
+                [14.47254546, -60.86889604],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_64b625fed483e49d4488ed09ab71ec30 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2cff12fb43f3d69e85945fb2d6a9470c = $(`<div id="html_2cff12fb43f3d69e85945fb2d6a9470c" style="width: 100.0%; height: 100.0%;">Le Marin - Ecole Mixte B</div>`)[0];
+                popup_64b625fed483e49d4488ed09ab71ec30.setContent(html_2cff12fb43f3d69e85945fb2d6a9470c);
+            
+        
+
+        circle_marker_7ba646ba843632dd51340363bb9a69b9.bindPopup(popup_64b625fed483e49d4488ed09ab71ec30)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_7255c254cfc9ebfc459e29bff250c38e = L.circleMarker(
+                [14.47353742, -60.87426877],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_eeedf33ef90ac81e1c3a774e5917e581 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f983e1a866516168d0034f01eae1d6f9 = $(`<div id="html_f983e1a866516168d0034f01eae1d6f9" style="width: 100.0%; height: 100.0%;">Le Marin - Lycee Montgerald</div>`)[0];
+                popup_eeedf33ef90ac81e1c3a774e5917e581.setContent(html_f983e1a866516168d0034f01eae1d6f9);
+            
+        
+
+        circle_marker_7255c254cfc9ebfc459e29bff250c38e.bindPopup(popup_eeedf33ef90ac81e1c3a774e5917e581)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_48ecc6d378c8b0a4b1a0c72992a218b5 = L.circleMarker(
+                [14.47066162, -60.86355331],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_6654282933ef092ae0374027e913d066 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f5654b6833ab1507225a583f6cb040f = $(`<div id="html_2f5654b6833ab1507225a583f6cb040f" style="width: 100.0%; height: 100.0%;">Le Marin - Lycee Raymond Neris</div>`)[0];
+                popup_6654282933ef092ae0374027e913d066.setContent(html_2f5654b6833ab1507225a583f6cb040f);
+            
+        
+
+        circle_marker_48ecc6d378c8b0a4b1a0c72992a218b5.bindPopup(popup_6654282933ef092ae0374027e913d066)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_e9ee5ff9b396c4b9ee970992663952e5 = L.circleMarker(
+                [14.525804, -60.881832],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_89a50cffdd84d80741dd9f6453ec1a07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2affbaca91b526a1469288fb308c8ad = $(`<div id="html_d2affbaca91b526a1469288fb308c8ad" style="width: 100.0%; height: 100.0%;">RIVIERE PILOTE - Ecole Maternelle la Josseaud</div>`)[0];
+                popup_89a50cffdd84d80741dd9f6453ec1a07.setContent(html_d2affbaca91b526a1469288fb308c8ad);
+            
+        
+
+        circle_marker_e9ee5ff9b396c4b9ee970992663952e5.bindPopup(popup_89a50cffdd84d80741dd9f6453ec1a07)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_c2d1d3b831d87814362fddb556a6d305 = L.circleMarker(
+                [14.51232659, -60.90965044],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_6d729af898dd3f2a6ea9c7df73d090a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f20784cfea6c681320160cbc717afa26 = $(`<div id="html_f20784cfea6c681320160cbc717afa26" style="width: 100.0%; height: 100.0%;">Riviere Pilote - Ecole Primaire Prefontaine</div>`)[0];
+                popup_6d729af898dd3f2a6ea9c7df73d090a5.setContent(html_f20784cfea6c681320160cbc717afa26);
+            
+        
+
+        circle_marker_c2d1d3b831d87814362fddb556a6d305.bindPopup(popup_6d729af898dd3f2a6ea9c7df73d090a5)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_9dee38ed967dac78ec67665aaf2f6caf = L.circleMarker(
+                [14.48091143, -60.90787042],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_d403c739a413519cd029c27b67aa7c3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec46ace5b4648ad6cf093ab67549c0ce = $(`<div id="html_ec46ace5b4648ad6cf093ab67549c0ce" style="width: 100.0%; height: 100.0%;">RIVIERE PILOTE - College Jacques Roumain</div>`)[0];
+                popup_d403c739a413519cd029c27b67aa7c3c.setContent(html_ec46ace5b4648ad6cf093ab67549c0ce);
+            
+        
+
+        circle_marker_9dee38ed967dac78ec67665aaf2f6caf.bindPopup(popup_d403c739a413519cd029c27b67aa7c3c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_6f23cecfd27ebda63f33a65b6d0d7fff = L.circleMarker(
+                [14.48112883, -60.90519979],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_3fdca964f34ee87f318643f70a3a8f2c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0d3a09f70f6805cb0cd517c0823e9f3 = $(`<div id="html_b0d3a09f70f6805cb0cd517c0823e9f3" style="width: 100.0%; height: 100.0%;">RIVIERE PILOTE - Ecole Maternelle Manikou</div>`)[0];
+                popup_3fdca964f34ee87f318643f70a3a8f2c.setContent(html_b0d3a09f70f6805cb0cd517c0823e9f3);
+            
+        
+
+        circle_marker_6f23cecfd27ebda63f33a65b6d0d7fff.bindPopup(popup_3fdca964f34ee87f318643f70a3a8f2c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_6cb65ffdae33546302065b2ee3278f6c = L.circleMarker(
+                [14.525339, -60.88242397],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_8ca0c808c0056477234442cf4fd4adfe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3c7c003a86d08f70707a295aeec716e = $(`<div id="html_d3c7c003a86d08f70707a295aeec716e" style="width: 100.0%; height: 100.0%;">RIVIERE PILOTE - Ecole primaire Elie Scholastique</div>`)[0];
+                popup_8ca0c808c0056477234442cf4fd4adfe.setContent(html_d3c7c003a86d08f70707a295aeec716e);
+            
+        
+
+        circle_marker_6cb65ffdae33546302065b2ee3278f6c.bindPopup(popup_8ca0c808c0056477234442cf4fd4adfe)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_222a76945578d35ba65329685244e65b = L.circleMarker(
+                [14.487279, -60.902892],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_742bf387a5a745c19be7bc516bfdeb6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fa1c47806e72f1ca4bd2f021871590b = $(`<div id="html_2fa1c47806e72f1ca4bd2f021871590b" style="width: 100.0%; height: 100.0%;">RIVIERE PILOTE - Ecole Jules LUCRECE</div>`)[0];
+                popup_742bf387a5a745c19be7bc516bfdeb6e.setContent(html_2fa1c47806e72f1ca4bd2f021871590b);
+            
+        
+
+        circle_marker_222a76945578d35ba65329685244e65b.bindPopup(popup_742bf387a5a745c19be7bc516bfdeb6e)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_feb183fa731000cd303c01b7c40d85c7 = L.circleMarker(
+                [14.52653518, -60.9037944],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_d33be36deaab8388bdd6157c55c004a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_960fedb6df65b408df3343d01e855fcc = $(`<div id="html_960fedb6df65b408df3343d01e855fcc" style="width: 100.0%; height: 100.0%;">Riviere Pilote - Ecole Primaire La Renee</div>`)[0];
+                popup_d33be36deaab8388bdd6157c55c004a7.setContent(html_960fedb6df65b408df3343d01e855fcc);
+            
+        
+
+        circle_marker_feb183fa731000cd303c01b7c40d85c7.bindPopup(popup_d33be36deaab8388bdd6157c55c004a7)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_2ee9b2fd341f71bc5961c69114d9cdff = L.circleMarker(
+                [14.48083552, -60.90787702],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_33ebfef29629927754116faf35673088 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b3f36fb0155066525d82d1e327cfc72 = $(`<div id="html_1b3f36fb0155066525d82d1e327cfc72" style="width: 100.0%; height: 100.0%;">RIVIERE PILOTE - Ecole en Camee</div>`)[0];
+                popup_33ebfef29629927754116faf35673088.setContent(html_1b3f36fb0155066525d82d1e327cfc72);
+            
+        
+
+        circle_marker_2ee9b2fd341f71bc5961c69114d9cdff.bindPopup(popup_33ebfef29629927754116faf35673088)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_f3ff133a7f73b134ea7f8c0912d8d505 = L.circleMarker(
+                [14.43315944, -60.8805113],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_48f30ea40907d7d2f357d1afa1e1bd31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1b0b8cf6ca2e1271edddc66690213e0 = $(`<div id="html_a1b0b8cf6ca2e1271edddc66690213e0" style="width: 100.0%; height: 100.0%;">SAINTE ANNE - College Isidore pelage</div>`)[0];
+                popup_48f30ea40907d7d2f357d1afa1e1bd31.setContent(html_a1b0b8cf6ca2e1271edddc66690213e0);
+            
+        
+
+        circle_marker_f3ff133a7f73b134ea7f8c0912d8d505.bindPopup(popup_48f30ea40907d7d2f357d1afa1e1bd31)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_62871daed0509d7658a2871082c29739 = L.circleMarker(
+                [14.43789329, -60.87906522],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_a1a375c3b8fe4ff080a9b7568d6c5391 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2f3d45dc7cc69d9e2f8f3acddfa15b5 = $(`<div id="html_a2f3d45dc7cc69d9e2f8f3acddfa15b5" style="width: 100.0%; height: 100.0%;">SAINTE ANNE - Maternelle Aquarium</div>`)[0];
+                popup_a1a375c3b8fe4ff080a9b7568d6c5391.setContent(html_a2f3d45dc7cc69d9e2f8f3acddfa15b5);
+            
+        
+
+        circle_marker_62871daed0509d7658a2871082c29739.bindPopup(popup_a1a375c3b8fe4ff080a9b7568d6c5391)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_4d09c67c424920619255d47747698113 = L.circleMarker(
+                [14.4607073, -60.84764401],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_fceb03d18a19b241643069c1e2997cb3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7462fab377d71c55be368c77a855ad28 = $(`<div id="html_7462fab377d71c55be368c77a855ad28" style="width: 100.0%; height: 100.0%;">SAINTE ANNE - Primaire Barriere La Croix</div>`)[0];
+                popup_fceb03d18a19b241643069c1e2997cb3.setContent(html_7462fab377d71c55be368c77a855ad28);
+            
+        
+
+        circle_marker_4d09c67c424920619255d47747698113.bindPopup(popup_fceb03d18a19b241643069c1e2997cb3)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_d991e1023517d1409e96ac04ae2b05eb = L.circleMarker(
+                [14.47166837, -60.8353838],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_cea08a5d63d3385124ef238db1c6b76e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a4ddf78e55a5a49e19b55097d2e4a77 = $(`<div id="html_9a4ddf78e55a5a49e19b55097d2e4a77" style="width: 100.0%; height: 100.0%;">SAINTE ANNE - Primaire Cap Ferre</div>`)[0];
+                popup_cea08a5d63d3385124ef238db1c6b76e.setContent(html_9a4ddf78e55a5a49e19b55097d2e4a77);
+            
+        
+
+        circle_marker_d991e1023517d1409e96ac04ae2b05eb.bindPopup(popup_cea08a5d63d3385124ef238db1c6b76e)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_d16cfb37cc9cfff95826f6454ed2b030 = L.circleMarker(
+                [14.44484502, -60.87930713],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_44abbfe4ef7b67c9e1b983646accdc4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9d690ad6e1aac7471c8effd1a9ca21b = $(`<div id="html_f9d690ad6e1aac7471c8effd1a9ca21b" style="width: 100.0%; height: 100.0%;">SAINTE ANNE - Primaire Bellfond</div>`)[0];
+                popup_44abbfe4ef7b67c9e1b983646accdc4a.setContent(html_f9d690ad6e1aac7471c8effd1a9ca21b);
+            
+        
+
+        circle_marker_d16cfb37cc9cfff95826f6454ed2b030.bindPopup(popup_44abbfe4ef7b67c9e1b983646accdc4a)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8f534bc4121d2653e2e7124a73351fa4 = L.circleMarker(
+                [14.48235566, -61.00165869],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_24a8d2dcff0cb2d1b8f9c9824a8d42e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72b282668680cf031e8a2bff04ca3a96 = $(`<div id="html_72b282668680cf031e8a2bff04ca3a96" style="width: 100.0%; height: 100.0%;">Le Diamant - Ecole Maternelle O'MULLANE</div>`)[0];
+                popup_24a8d2dcff0cb2d1b8f9c9824a8d42e2.setContent(html_72b282668680cf031e8a2bff04ca3a96);
+            
+        
+
+        circle_marker_8f534bc4121d2653e2e7124a73351fa4.bindPopup(popup_24a8d2dcff0cb2d1b8f9c9824a8d42e2)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_2de9066f80f24143e5fcb278b29d8936 = L.circleMarker(
+                [14.48474931, -61.03022988],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_495ce2a443c24da6bbb250e52b14df86 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a7038cdd7e9f99b1d875b9ce5df62e6 = $(`<div id="html_5a7038cdd7e9f99b1d875b9ce5df62e6" style="width: 100.0%; height: 100.0%;">Le Diamant - Ecole Primaire Carriere</div>`)[0];
+                popup_495ce2a443c24da6bbb250e52b14df86.setContent(html_5a7038cdd7e9f99b1d875b9ce5df62e6);
+            
+        
+
+        circle_marker_2de9066f80f24143e5fcb278b29d8936.bindPopup(popup_495ce2a443c24da6bbb250e52b14df86)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_cd314915665192b04748e2a399e0fa9f = L.circleMarker(
+                [14.48043651, -61.02376928],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_e18cb9c46962a73aa051aeb6ea6f54b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6344862d2b62054abb7f5a72cc4d999 = $(`<div id="html_f6344862d2b62054abb7f5a72cc4d999" style="width: 100.0%; height: 100.0%;">Le Diamant - Ecole Primaire du Bourg</div>`)[0];
+                popup_e18cb9c46962a73aa051aeb6ea6f54b2.setContent(html_f6344862d2b62054abb7f5a72cc4d999);
+            
+        
+
+        circle_marker_cd314915665192b04748e2a399e0fa9f.bindPopup(popup_e18cb9c46962a73aa051aeb6ea6f54b2)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_b8fb9dcad7e30e01a0e0bfd9f20a8241 = L.circleMarker(
+                [14.48474931, -61.03022988],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_373913d6867316cef1543dc824805a94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27d5527767ec9714f5f9f0d977806fd8 = $(`<div id="html_27d5527767ec9714f5f9f0d977806fd8" style="width: 100.0%; height: 100.0%;">Le Diamant - College du Diamant</div>`)[0];
+                popup_373913d6867316cef1543dc824805a94.setContent(html_27d5527767ec9714f5f9f0d977806fd8);
+            
+        
+
+        circle_marker_b8fb9dcad7e30e01a0e0bfd9f20a8241.bindPopup(popup_373913d6867316cef1543dc824805a94)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_f86bb86e320d85e31719771f6d01c16f = L.circleMarker(
+                [14.5742909, -60.97409844],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_90b1435301cdcaef2b825cec033fc5e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e322f830c04edcc6b9db586d6dd1bdea = $(`<div id="html_e322f830c04edcc6b9db586d6dd1bdea" style="width: 100.0%; height: 100.0%;">DUCOS - College ASSELIN de BEAUVILLE</div>`)[0];
+                popup_90b1435301cdcaef2b825cec033fc5e2.setContent(html_e322f830c04edcc6b9db586d6dd1bdea);
+            
+        
+
+        circle_marker_f86bb86e320d85e31719771f6d01c16f.bindPopup(popup_90b1435301cdcaef2b825cec033fc5e2)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_a97e0e646100fa40f24970449d5ce917 = L.circleMarker(
+                [14.57427039, -60.97407257],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_8b4120840f52a5efca6013204b80678e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5523bc3b7238836870ec2476b029c120 = $(`<div id="html_5523bc3b7238836870ec2476b029c120" style="width: 100.0%; height: 100.0%;">DUCOS - Ecole Solange ARIBO</div>`)[0];
+                popup_8b4120840f52a5efca6013204b80678e.setContent(html_5523bc3b7238836870ec2476b029c120);
+            
+        
+
+        circle_marker_a97e0e646100fa40f24970449d5ce917.bindPopup(popup_8b4120840f52a5efca6013204b80678e)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_53b71ce6df655ba37bd3d850c59bd9cb = L.circleMarker(
+                [14.57427039, -60.97407257],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_cd10697885c0f1817385dcfa85995a8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8c76009d55df4d0d76bf2c47ac8c412 = $(`<div id="html_f8c76009d55df4d0d76bf2c47ac8c412" style="width: 100.0%; height: 100.0%;">DUCOS - Ramassage scolaire Ecoles et College</div>`)[0];
+                popup_cd10697885c0f1817385dcfa85995a8d.setContent(html_f8c76009d55df4d0d76bf2c47ac8c412);
+            
+        
+
+        circle_marker_53b71ce6df655ba37bd3d850c59bd9cb.bindPopup(popup_cd10697885c0f1817385dcfa85995a8d)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8953e333fb6b2c62fa231bc05d783ed4 = L.circleMarker(
+                [14.5742909, -60.97409844],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_97817ea263ab0d98ded80a496895e043 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5a6332a799342119cfdc87c4ec10a5f = $(`<div id="html_a5a6332a799342119cfdc87c4ec10a5f" style="width: 100.0%; height: 100.0%;">DUCOS - Ecole L M. MAGDELEINE</div>`)[0];
+                popup_97817ea263ab0d98ded80a496895e043.setContent(html_a5a6332a799342119cfdc87c4ec10a5f);
+            
+        
+
+        circle_marker_8953e333fb6b2c62fa231bc05d783ed4.bindPopup(popup_97817ea263ab0d98ded80a496895e043)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_58dc2bb4bea50e4be90697b795b056f9 = L.circleMarker(
+                [14.57427039, -60.97407257],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_c912681fbed98e77e83f3dbb4409cd13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11b005e8c58300c6ba594c7cec07a6cf = $(`<div id="html_11b005e8c58300c6ba594c7cec07a6cf" style="width: 100.0%; height: 100.0%;">DUCOS - Ecole Primaire Yolande STE ROSE</div>`)[0];
+                popup_c912681fbed98e77e83f3dbb4409cd13.setContent(html_11b005e8c58300c6ba594c7cec07a6cf);
+            
+        
+
+        circle_marker_58dc2bb4bea50e4be90697b795b056f9.bindPopup(popup_c912681fbed98e77e83f3dbb4409cd13)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_74a9ec6ceb4018cf613d4bf5ab413781 = L.circleMarker(
+                [14.60801276, -60.96271416],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_6d03a91ed0b4fa9fc6183a38bf921872 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f28c8ce2bde655e095aba2183ff82a2 = $(`<div id="html_2f28c8ce2bde655e095aba2183ff82a2" style="width: 100.0%; height: 100.0%;">Ducos - LEGTA de Croix Rivail</div>`)[0];
+                popup_6d03a91ed0b4fa9fc6183a38bf921872.setContent(html_2f28c8ce2bde655e095aba2183ff82a2);
+            
+        
+
+        circle_marker_74a9ec6ceb4018cf613d4bf5ab413781.bindPopup(popup_6d03a91ed0b4fa9fc6183a38bf921872)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_6408e438620051ecab2ac2995d56128c = L.circleMarker(
+                [14.57132471, -60.97070947],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_502febc5731fa0354a0f600615c4debd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7cd22a7f77cf79b1c7230f345ee05d54 = $(`<div id="html_7cd22a7f77cf79b1c7230f345ee05d54" style="width: 100.0%; height: 100.0%;">Ducos - Lycee Paulette Nardal (ex Centre Sud)</div>`)[0];
+                popup_502febc5731fa0354a0f600615c4debd.setContent(html_7cd22a7f77cf79b1c7230f345ee05d54);
+            
+        
+
+        circle_marker_6408e438620051ecab2ac2995d56128c.bindPopup(popup_502febc5731fa0354a0f600615c4debd)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8698e2290c873947cf1900c742f6454d = L.circleMarker(
+                [14.5742909, -60.97409844],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_54a9b17af980166e0cf85440bd5e9ea1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ae4fcc531dea8e96d59e6b8747fdb28 = $(`<div id="html_6ae4fcc531dea8e96d59e6b8747fdb28" style="width: 100.0%; height: 100.0%;">DUCOS - Ecole Maternelle SEGUIRAN</div>`)[0];
+                popup_54a9b17af980166e0cf85440bd5e9ea1.setContent(html_6ae4fcc531dea8e96d59e6b8747fdb28);
+            
+        
+
+        circle_marker_8698e2290c873947cf1900c742f6454d.bindPopup(popup_54a9b17af980166e0cf85440bd5e9ea1)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8774fc70be6c9feb3b190a1088343212 = L.circleMarker(
+                [14.619828, -60.910998],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_f09bfeffe3255b46299a423f063e96d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04629c09f5d926704983d6709b9f9136 = $(`<div id="html_04629c09f5d926704983d6709b9f9136" style="width: 100.0%; height: 100.0%;">Le Francois - College Trianon</div>`)[0];
+                popup_f09bfeffe3255b46299a423f063e96d1.setContent(html_04629c09f5d926704983d6709b9f9136);
+            
+        
+
+        circle_marker_8774fc70be6c9feb3b190a1088343212.bindPopup(popup_f09bfeffe3255b46299a423f063e96d1)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_1f9ef8ee9231454849fdadc6f4e84592 = L.circleMarker(
+                [14.61668089, -60.89819672],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_becae042ec972bc0e551e78e11ec0fe6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bb6071b0877b919cc7ffbde075c48ce = $(`<div id="html_5bb6071b0877b919cc7ffbde075c48ce" style="width: 100.0%; height: 100.0%;">Le Francois - College Emile et Jeanne ADENET</div>`)[0];
+                popup_becae042ec972bc0e551e78e11ec0fe6.setContent(html_5bb6071b0877b919cc7ffbde075c48ce);
+            
+        
+
+        circle_marker_1f9ef8ee9231454849fdadc6f4e84592.bindPopup(popup_becae042ec972bc0e551e78e11ec0fe6)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_436a70a16111bd09f9ae7b14a4f9043b = L.circleMarker(
+                [14.61670679, -60.90091665],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_c2b33c66de2d4cdf2abb296755412317 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a54d1bceafdc33f9145666be250a2537 = $(`<div id="html_a54d1bceafdc33f9145666be250a2537" style="width: 100.0%; height: 100.0%;">Le Francois - Ecole Maternelle Duval</div>`)[0];
+                popup_c2b33c66de2d4cdf2abb296755412317.setContent(html_a54d1bceafdc33f9145666be250a2537);
+            
+        
+
+        circle_marker_436a70a16111bd09f9ae7b14a4f9043b.bindPopup(popup_c2b33c66de2d4cdf2abb296755412317)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_78c52f7b83d0e327616b3ae025150975 = L.circleMarker(
+                [0.0, 0.0],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_0b413ea9d537b17ad82fbbd7ee71be3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b46bbf308318d14c23012b3a79e26894 = $(`<div id="html_b46bbf308318d14c23012b3a79e26894" style="width: 100.0%; height: 100.0%;">FRANCOIS - Morne Pitault A (Primaire)</div>`)[0];
+                popup_0b413ea9d537b17ad82fbbd7ee71be3f.setContent(html_b46bbf308318d14c23012b3a79e26894);
+            
+        
+
+        circle_marker_78c52f7b83d0e327616b3ae025150975.bindPopup(popup_0b413ea9d537b17ad82fbbd7ee71be3f)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_a3dd12c35868dd4d43644777dbe55768 = L.circleMarker(
+                [14.61315139, -60.90200236],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_6c602e6baaf6d36bfbf91c61b0c4e78c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91b43e04996fddf95a8971d1d1df51ca = $(`<div id="html_91b43e04996fddf95a8971d1d1df51ca" style="width: 100.0%; height: 100.0%;">Le Francois - Ecole Primaire A. Marc</div>`)[0];
+                popup_6c602e6baaf6d36bfbf91c61b0c4e78c.setContent(html_91b43e04996fddf95a8971d1d1df51ca);
+            
+        
+
+        circle_marker_a3dd12c35868dd4d43644777dbe55768.bindPopup(popup_6c602e6baaf6d36bfbf91c61b0c4e78c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_c51f02475bb44de81f3f12cf20ea7551 = L.circleMarker(
+                [14.60110404, -60.89368508],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_b65277368fe7ffbaaaa2fd4c92eb86ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d964c66a62b9b9e0951b500d1f63457d = $(`<div id="html_d964c66a62b9b9e0951b500d1f63457d" style="width: 100.0%; height: 100.0%;">Le Francois - Ecole Bois Soldat</div>`)[0];
+                popup_b65277368fe7ffbaaaa2fd4c92eb86ac.setContent(html_d964c66a62b9b9e0951b500d1f63457d);
+            
+        
+
+        circle_marker_c51f02475bb44de81f3f12cf20ea7551.bindPopup(popup_b65277368fe7ffbaaaa2fd4c92eb86ac)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_06112f741e7edf1eac650230d822e5dd = L.circleMarker(
+                [14.63787113, -60.92117635],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_545cf05b2d6f235d50f6960a2f0ae2c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b67256ad3f2ee103483c52511336a2be = $(`<div id="html_b67256ad3f2ee103483c52511336a2be" style="width: 100.0%; height: 100.0%;">Le Francois - Ecole de Chopotte Bonny</div>`)[0];
+                popup_545cf05b2d6f235d50f6960a2f0ae2c5.setContent(html_b67256ad3f2ee103483c52511336a2be);
+            
+        
+
+        circle_marker_06112f741e7edf1eac650230d822e5dd.bindPopup(popup_545cf05b2d6f235d50f6960a2f0ae2c5)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_ce0f87409f17696c77f04343ceadded1 = L.circleMarker(
+                [14.61499, -60.905086],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_39baeb9559174bc8b43a7d3a86ab591b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5abf376aaeb7ae6e0330cb3933e775ee = $(`<div id="html_5abf376aaeb7ae6e0330cb3933e775ee" style="width: 100.0%; height: 100.0%;">Le Francois - Ecole Emmanuel Bruno</div>`)[0];
+                popup_39baeb9559174bc8b43a7d3a86ab591b.setContent(html_5abf376aaeb7ae6e0330cb3933e775ee);
+            
+        
+
+        circle_marker_ce0f87409f17696c77f04343ceadded1.bindPopup(popup_39baeb9559174bc8b43a7d3a86ab591b)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_d8e804165cba06833bf62338bff155e6 = L.circleMarker(
+                [0.0, 0.0],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_b05775f496edd6206ab09d911e4b1be7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d17e7d3ddc340483f99309a5ee46631a = $(`<div id="html_d17e7d3ddc340483f99309a5ee46631a" style="width: 100.0%; height: 100.0%;">FRANCOIS - Ecole de PERRIOLAT</div>`)[0];
+                popup_b05775f496edd6206ab09d911e4b1be7.setContent(html_d17e7d3ddc340483f99309a5ee46631a);
+            
+        
+
+        circle_marker_d8e804165cba06833bf62338bff155e6.bindPopup(popup_b05775f496edd6206ab09d911e4b1be7)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_980f2a43734337fb70379cb1f912ed1f = L.circleMarker(
+                [14.61693716, -60.89787268],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_56dcc9fa02db3c7267d24f12710a0d4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9b2f67262089c1d7fd2037db969fa20 = $(`<div id="html_b9b2f67262089c1d7fd2037db969fa20" style="width: 100.0%; height: 100.0%;">Le Francois - Lycee la Jetee</div>`)[0];
+                popup_56dcc9fa02db3c7267d24f12710a0d4c.setContent(html_b9b2f67262089c1d7fd2037db969fa20);
+            
+        
+
+        circle_marker_980f2a43734337fb70379cb1f912ed1f.bindPopup(popup_56dcc9fa02db3c7267d24f12710a0d4c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_c13e75286e3b07d36f215fbfa8f8a190 = L.circleMarker(
+                [14.57031, -60.90195751],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_17921529739f55338b05e26a51ce3e26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d84ecaf717b8410c3f058992b362ee9e = $(`<div id="html_d84ecaf717b8410c3f058992b362ee9e" style="width: 100.0%; height: 100.0%;">Le Francois - Baldara (Raisiniers)</div>`)[0];
+                popup_17921529739f55338b05e26a51ce3e26.setContent(html_d84ecaf717b8410c3f058992b362ee9e);
+            
+        
+
+        circle_marker_c13e75286e3b07d36f215fbfa8f8a190.bindPopup(popup_17921529739f55338b05e26a51ce3e26)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_b6a1b226fe4470546f8251bfba2e43ba = L.circleMarker(
+                [14.57516612, -60.90587912],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_e9e74c20514eb32199b543b9d58b1e4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85fbc22724421acffb10eeda5a14297c = $(`<div id="html_85fbc22724421acffb10eeda5a14297c" style="width: 100.0%; height: 100.0%;">Le Francois - Plaisance</div>`)[0];
+                popup_e9e74c20514eb32199b543b9d58b1e4b.setContent(html_85fbc22724421acffb10eeda5a14297c);
+            
+        
+
+        circle_marker_b6a1b226fe4470546f8251bfba2e43ba.bindPopup(popup_e9e74c20514eb32199b543b9d58b1e4b)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_9ffdb54112cb7ea8ead47e1a17745615 = L.circleMarker(
+                [14.58009456, -60.90313757],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_6116fe97b40eee9232bae44742f1b7ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6928410b1cdb87a5a451ef2198df1f07 = $(`<div id="html_6928410b1cdb87a5a451ef2198df1f07" style="width: 100.0%; height: 100.0%;">Le Francois - Morne aux Vents</div>`)[0];
+                popup_6116fe97b40eee9232bae44742f1b7ca.setContent(html_6928410b1cdb87a5a451ef2198df1f07);
+            
+        
+
+        circle_marker_9ffdb54112cb7ea8ead47e1a17745615.bindPopup(popup_6116fe97b40eee9232bae44742f1b7ca)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_cfb7a6d8bca3b59927ec3eaefd7a628f = L.circleMarker(
+                [14.59286537, -60.91486406],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_e6849c1600ff97927ca5cc527fa86e8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a71228a48089fa6d7489b8d9385ada2 = $(`<div id="html_9a71228a48089fa6d7489b8d9385ada2" style="width: 100.0%; height: 100.0%;">Le Francois - Bisette</div>`)[0];
+                popup_e6849c1600ff97927ca5cc527fa86e8e.setContent(html_9a71228a48089fa6d7489b8d9385ada2);
+            
+        
+
+        circle_marker_cfb7a6d8bca3b59927ec3eaefd7a628f.bindPopup(popup_e6849c1600ff97927ca5cc527fa86e8e)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_540ea47b1f3f74af37e30d3d31bc0e2e = L.circleMarker(
+                [14.63059003, -60.94357274],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_48a0189e8943a7217be85f19c75999c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f9fb83acf107fcbbb17edd1e7270748 = $(`<div id="html_4f9fb83acf107fcbbb17edd1e7270748" style="width: 100.0%; height: 100.0%;">Le Francois - Belle Ame</div>`)[0];
+                popup_48a0189e8943a7217be85f19c75999c9.setContent(html_4f9fb83acf107fcbbb17edd1e7270748);
+            
+        
+
+        circle_marker_540ea47b1f3f74af37e30d3d31bc0e2e.bindPopup(popup_48a0189e8943a7217be85f19c75999c9)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8aaa62dcb383abc641391523390f46cc = L.circleMarker(
+                [14.62596707, -60.9447737],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_d03f73fc8a7f3db0f23f07c2362d8ecd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_367c3a0a6c5d9ca4bd9eff2f99107eab = $(`<div id="html_367c3a0a6c5d9ca4bd9eff2f99107eab" style="width: 100.0%; height: 100.0%;">Le Francois - Croix Pelage</div>`)[0];
+                popup_d03f73fc8a7f3db0f23f07c2362d8ecd.setContent(html_367c3a0a6c5d9ca4bd9eff2f99107eab);
+            
+        
+
+        circle_marker_8aaa62dcb383abc641391523390f46cc.bindPopup(popup_d03f73fc8a7f3db0f23f07c2362d8ecd)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_486244281b94efebce2f24d560f6f5ad = L.circleMarker(
+                [14.6184822, -60.9412264],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_999487064d63e0c56449cc00c429103c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34cda4da294af4fcd42bf593cedc3ff5 = $(`<div id="html_34cda4da294af4fcd42bf593cedc3ff5" style="width: 100.0%; height: 100.0%;">Le Francois - Croisee Desroses</div>`)[0];
+                popup_999487064d63e0c56449cc00c429103c.setContent(html_34cda4da294af4fcd42bf593cedc3ff5);
+            
+        
+
+        circle_marker_486244281b94efebce2f24d560f6f5ad.bindPopup(popup_999487064d63e0c56449cc00c429103c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_4a22145d89a6f8b47498175b99f5be38 = L.circleMarker(
+                [14.63413457, -60.92031472],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_f1ac6510c5d8f705079356a3743e3bf1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ba63959eb6d10b231f73fb2777222d2 = $(`<div id="html_3ba63959eb6d10b231f73fb2777222d2" style="width: 100.0%; height: 100.0%;">Le Francois - Chopotte</div>`)[0];
+                popup_f1ac6510c5d8f705079356a3743e3bf1.setContent(html_3ba63959eb6d10b231f73fb2777222d2);
+            
+        
+
+        circle_marker_4a22145d89a6f8b47498175b99f5be38.bindPopup(popup_f1ac6510c5d8f705079356a3743e3bf1)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_db27bb2b1a61e66eaacc28ea6c6263ab = L.circleMarker(
+                [14.63414056, -60.92031539],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_9bcabf08d0bb9efdfe6791d44793b635 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0a6d6cdcf463dd4e50ffa521bc55e20 = $(`<div id="html_c0a6d6cdcf463dd4e50ffa521bc55e20" style="width: 100.0%; height: 100.0%;">Le Francois - Croisee Chopotte</div>`)[0];
+                popup_9bcabf08d0bb9efdfe6791d44793b635.setContent(html_c0a6d6cdcf463dd4e50ffa521bc55e20);
+            
+        
+
+        circle_marker_db27bb2b1a61e66eaacc28ea6c6263ab.bindPopup(popup_9bcabf08d0bb9efdfe6791d44793b635)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_338bd1e211ab28fe1dc9f946c74cae21 = L.circleMarker(
+                [14.52441384, -60.86041877],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_0c46cad5aaef60e7f4e65f5f52a45fbb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b78d24dfae8fd800256071b6044fd390 = $(`<div id="html_b78d24dfae8fd800256071b6044fd390" style="width: 100.0%; height: 100.0%;">Le Marin - Beaujolais</div>`)[0];
+                popup_0c46cad5aaef60e7f4e65f5f52a45fbb.setContent(html_b78d24dfae8fd800256071b6044fd390);
+            
+        
+
+        circle_marker_338bd1e211ab28fe1dc9f946c74cae21.bindPopup(popup_0c46cad5aaef60e7f4e65f5f52a45fbb)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_041040f277329b9f05bbcc6330c9d7d4 = L.circleMarker(
+                [14.50628375, -60.86266248],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_31ff6702f83ee492698128a2d4485ec7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0615176528a9febafe9e3c6bcea19b9 = $(`<div id="html_c0615176528a9febafe9e3c6bcea19b9" style="width: 100.0%; height: 100.0%;">Le Marin - Fond Debasse</div>`)[0];
+                popup_31ff6702f83ee492698128a2d4485ec7.setContent(html_c0615176528a9febafe9e3c6bcea19b9);
+            
+        
+
+        circle_marker_041040f277329b9f05bbcc6330c9d7d4.bindPopup(popup_31ff6702f83ee492698128a2d4485ec7)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_00b07a96eb2f4ec744aec8b2b5f31295 = L.circleMarker(
+                [14.4942789, -60.86015682],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_65e3baa65926e936c3754be957f4e7a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d092142d88a9f7834f77070417976eae = $(`<div id="html_d092142d88a9f7834f77070417976eae" style="width: 100.0%; height: 100.0%;">Le Marin - Morne Courbaril</div>`)[0];
+                popup_65e3baa65926e936c3754be957f4e7a2.setContent(html_d092142d88a9f7834f77070417976eae);
+            
+        
+
+        circle_marker_00b07a96eb2f4ec744aec8b2b5f31295.bindPopup(popup_65e3baa65926e936c3754be957f4e7a2)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_37b477be78e4803572a9556df482494b = L.circleMarker(
+                [14.49433518, -60.87937369],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_bc075d074082cbf99d87430d37987405 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_660bdb5019cc9a5f6425799ced012046 = $(`<div id="html_660bdb5019cc9a5f6425799ced012046" style="width: 100.0%; height: 100.0%;">Le Marin - Tocnay</div>`)[0];
+                popup_bc075d074082cbf99d87430d37987405.setContent(html_660bdb5019cc9a5f6425799ced012046);
+            
+        
+
+        circle_marker_37b477be78e4803572a9556df482494b.bindPopup(popup_bc075d074082cbf99d87430d37987405)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_92d9872165e563be111afa3a1e89e837 = L.circleMarker(
+                [14.48918835, -60.87964975],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_b40cbbd54d960a7be3f90d904d0fa33d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edf32aac5fc81616a21e63a1e0aaf019 = $(`<div id="html_edf32aac5fc81616a21e63a1e0aaf019" style="width: 100.0%; height: 100.0%;">Le Marin - Mare Capron</div>`)[0];
+                popup_b40cbbd54d960a7be3f90d904d0fa33d.setContent(html_edf32aac5fc81616a21e63a1e0aaf019);
+            
+        
+
+        circle_marker_92d9872165e563be111afa3a1e89e837.bindPopup(popup_b40cbbd54d960a7be3f90d904d0fa33d)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_f2338cf6392db67b016f24b0545ccf1c = L.circleMarker(
+                [14.47628874, -60.87960202],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_8fe012acc3f79cba8dc4bbf04872e0f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7995e3fe803efae9aec911c53581790d = $(`<div id="html_7995e3fe803efae9aec911c53581790d" style="width: 100.0%; height: 100.0%;">Le Marin - Cedalise</div>`)[0];
+                popup_8fe012acc3f79cba8dc4bbf04872e0f7.setContent(html_7995e3fe803efae9aec911c53581790d);
+            
+        
+
+        circle_marker_f2338cf6392db67b016f24b0545ccf1c.bindPopup(popup_8fe012acc3f79cba8dc4bbf04872e0f7)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_20d9951a024055771acf5b643344005a = L.circleMarker(
+                [14.47353742, -60.87426877],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_ad2515c5c7e5a54589d7396233b75a31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7962f83d41ffdde67e1f74c7cbd391f0 = $(`<div id="html_7962f83d41ffdde67e1f74c7cbd391f0" style="width: 100.0%; height: 100.0%;">Le Marin - Montgerald/Marine Bay</div>`)[0];
+                popup_ad2515c5c7e5a54589d7396233b75a31.setContent(html_7962f83d41ffdde67e1f74c7cbd391f0);
+            
+        
+
+        circle_marker_20d9951a024055771acf5b643344005a.bindPopup(popup_ad2515c5c7e5a54589d7396233b75a31)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_c1bb8a170ad593ce10083953f745d450 = L.circleMarker(
+                [14.47430621, -60.87734102],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_43724d0936b029bd43918de2f487cb6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38ea454e1c073f889a0a7bddde47fbac = $(`<div id="html_38ea454e1c073f889a0a7bddde47fbac" style="width: 100.0%; height: 100.0%;">Le Marin - Citee Garifuna</div>`)[0];
+                popup_43724d0936b029bd43918de2f487cb6f.setContent(html_38ea454e1c073f889a0a7bddde47fbac);
+            
+        
+
+        circle_marker_c1bb8a170ad593ce10083953f745d450.bindPopup(popup_43724d0936b029bd43918de2f487cb6f)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_64b7570dfef71c0f3dc914dbc3bbad5b = L.circleMarker(
+                [14.48438674, -60.83193976],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_fde42183505b6e05c698643c7e2bf94d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5f5f1dcb5e26bfd126fbc43ce813b8b = $(`<div id="html_c5f5f1dcb5e26bfd126fbc43ce813b8b" style="width: 100.0%; height: 100.0%;">Le Marin - Cap Beauchene</div>`)[0];
+                popup_fde42183505b6e05c698643c7e2bf94d.setContent(html_c5f5f1dcb5e26bfd126fbc43ce813b8b);
+            
+        
+
+        circle_marker_64b7570dfef71c0f3dc914dbc3bbad5b.bindPopup(popup_fde42183505b6e05c698643c7e2bf94d)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_f2e5d818043ce7bd7e45566169e04163 = L.circleMarker(
+                [14.49085982, -60.83469161],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_3527f9d5f48c5436d97d5ae52d40b2c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b9fcade1dffc90915da4424ad52eb30 = $(`<div id="html_2b9fcade1dffc90915da4424ad52eb30" style="width: 100.0%; height: 100.0%;">Le Marin - Cap Belle Etoile</div>`)[0];
+                popup_3527f9d5f48c5436d97d5ae52d40b2c9.setContent(html_2b9fcade1dffc90915da4424ad52eb30);
+            
+        
+
+        circle_marker_f2e5d818043ce7bd7e45566169e04163.bindPopup(popup_3527f9d5f48c5436d97d5ae52d40b2c9)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_5ae8c724c5505b4b6ab7b99d8d802e6b = L.circleMarker(
+                [14.46096334, -60.88848829],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_542bd5ae027cc851a85af59db14ae5be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23b64b5615fae009c0953139061083f2 = $(`<div id="html_23b64b5615fae009c0953139061083f2" style="width: 100.0%; height: 100.0%;">Le Marin - Rd Pt Macena (Abris)</div>`)[0];
+                popup_542bd5ae027cc851a85af59db14ae5be.setContent(html_23b64b5615fae009c0953139061083f2);
+            
+        
+
+        circle_marker_5ae8c724c5505b4b6ab7b99d8d802e6b.bindPopup(popup_542bd5ae027cc851a85af59db14ae5be)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_0b1e620e80f865f2584e7c29631be1af = L.circleMarker(
+                [14.46958402, -60.8930474],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_1f4fdea5555bafae0ba619fe0e504d6c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7236b092c55c6fb2c3daf2019cd72eeb = $(`<div id="html_7236b092c55c6fb2c3daf2019cd72eeb" style="width: 100.0%; height: 100.0%;">Le Marin - 1er Abris La Bernard</div>`)[0];
+                popup_1f4fdea5555bafae0ba619fe0e504d6c.setContent(html_7236b092c55c6fb2c3daf2019cd72eeb);
+            
+        
+
+        circle_marker_0b1e620e80f865f2584e7c29631be1af.bindPopup(popup_1f4fdea5555bafae0ba619fe0e504d6c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8fc998ba996b0e66c6ad0007a6ff0d15 = L.circleMarker(
+                [14.46775797, -60.89688261],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_66653203bcf3a2cec7eb147ed718cff8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd29a0ecac5185443ed6e14a267a2d26 = $(`<div id="html_dd29a0ecac5185443ed6e14a267a2d26" style="width: 100.0%; height: 100.0%;">Le Marin - 2eme Abris La Bernard</div>`)[0];
+                popup_66653203bcf3a2cec7eb147ed718cff8.setContent(html_dd29a0ecac5185443ed6e14a267a2d26);
+            
+        
+
+        circle_marker_8fc998ba996b0e66c6ad0007a6ff0d15.bindPopup(popup_66653203bcf3a2cec7eb147ed718cff8)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_9ead039fbf7bacbee1879feb0cdf8124 = L.circleMarker(
+                [14.47121384, -60.8912549],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_20fc0d9367df5f5ef82e43e8f6e9dcf8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b23d3864b910cebdd8fff76e74b21cb7 = $(`<div id="html_b23d3864b910cebdd8fff76e74b21cb7" style="width: 100.0%; height: 100.0%;">Le Marin - Morne Gommier (Chapelle)</div>`)[0];
+                popup_20fc0d9367df5f5ef82e43e8f6e9dcf8.setContent(html_b23d3864b910cebdd8fff76e74b21cb7);
+            
+        
+
+        circle_marker_9ead039fbf7bacbee1879feb0cdf8124.bindPopup(popup_20fc0d9367df5f5ef82e43e8f6e9dcf8)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_e6718ff79c386267ae27855ecdb13709 = L.circleMarker(
+                [14.47256961, -60.89149022],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_f4af039e55e03066bab7946754322b89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9f49f0b745c21fbab828fcde5694f81 = $(`<div id="html_d9f49f0b745c21fbab828fcde5694f81" style="width: 100.0%; height: 100.0%;">Le Marin - Boucan</div>`)[0];
+                popup_f4af039e55e03066bab7946754322b89.setContent(html_d9f49f0b745c21fbab828fcde5694f81);
+            
+        
+
+        circle_marker_e6718ff79c386267ae27855ecdb13709.bindPopup(popup_f4af039e55e03066bab7946754322b89)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_537ec05b833961a86bb26f320a1780e0 = L.circleMarker(
+                [14.47315714, -60.89176633],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_5e2843121db6fba17ef1f9c6d0167b23 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16b762a8fd47a77f2017f415d53093c0 = $(`<div id="html_16b762a8fd47a77f2017f415d53093c0" style="width: 100.0%; height: 100.0%;">Le Marin - Entree Suffrin</div>`)[0];
+                popup_5e2843121db6fba17ef1f9c6d0167b23.setContent(html_16b762a8fd47a77f2017f415d53093c0);
+            
+        
+
+        circle_marker_537ec05b833961a86bb26f320a1780e0.bindPopup(popup_5e2843121db6fba17ef1f9c6d0167b23)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_fc5595a6469fd882adb14db56bf872b8 = L.circleMarker(
+                [14.46250883, -60.88842778],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_2d93154d35c8de1be4543dffaee5ca64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bf234a0b04c8e700fb96c1d1e54f9d0 = $(`<div id="html_0bf234a0b04c8e700fb96c1d1e54f9d0" style="width: 100.0%; height: 100.0%;">Le Marin - Duprey</div>`)[0];
+                popup_2d93154d35c8de1be4543dffaee5ca64.setContent(html_0bf234a0b04c8e700fb96c1d1e54f9d0);
+            
+        
+
+        circle_marker_fc5595a6469fd882adb14db56bf872b8.bindPopup(popup_2d93154d35c8de1be4543dffaee5ca64)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_8b2b0740f8b24e64bd69c9ec685868cb = L.circleMarker(
+                [14.51802463, -60.86022149],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_843c340b9807cbed266b630bac15f89f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_706a4cfb0d09a906dd34c249bc293487 = $(`<div id="html_706a4cfb0d09a906dd34c249bc293487" style="width: 100.0%; height: 100.0%;">Le Marin - Carriere</div>`)[0];
+                popup_843c340b9807cbed266b630bac15f89f.setContent(html_706a4cfb0d09a906dd34c249bc293487);
+            
+        
+
+        circle_marker_8b2b0740f8b24e64bd69c9ec685868cb.bindPopup(popup_843c340b9807cbed266b630bac15f89f)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_4304e8b8b79386892cd2e05041e473ac = L.circleMarker(
+                [14.50170072, -60.86432157],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_36ef94a308684743fda60d637133e38c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b8b3834692a9b1ae92370405a7cbbf9 = $(`<div id="html_1b8b3834692a9b1ae92370405a7cbbf9" style="width: 100.0%; height: 100.0%;">Le Marin - Perou</div>`)[0];
+                popup_36ef94a308684743fda60d637133e38c.setContent(html_1b8b3834692a9b1ae92370405a7cbbf9);
+            
+        
+
+        circle_marker_4304e8b8b79386892cd2e05041e473ac.bindPopup(popup_36ef94a308684743fda60d637133e38c)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_0eb4ae278cc10946634931ddc2bd52ab = L.circleMarker(
+                [14.49194083, -60.86015051],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_93064f911a973ee2665c3e7656d26519 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed3299c18b69f6cb134fcb030ebe71e1 = $(`<div id="html_ed3299c18b69f6cb134fcb030ebe71e1" style="width: 100.0%; height: 100.0%;">Le Marin - La Huvet</div>`)[0];
+                popup_93064f911a973ee2665c3e7656d26519.setContent(html_ed3299c18b69f6cb134fcb030ebe71e1);
+            
+        
+
+        circle_marker_0eb4ae278cc10946634931ddc2bd52ab.bindPopup(popup_93064f911a973ee2665c3e7656d26519)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_a9518fee665bf7f46c08216b40428f07 = L.circleMarker(
+                [14.48294124, -60.86141347],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_a5270687f64ac060910acd881a41e580 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c9fc3f1041787366fcccbb5dfdf420e = $(`<div id="html_0c9fc3f1041787366fcccbb5dfdf420e" style="width: 100.0%; height: 100.0%;">Le Marin - Fond Gens Libre</div>`)[0];
+                popup_a5270687f64ac060910acd881a41e580.setContent(html_0c9fc3f1041787366fcccbb5dfdf420e);
+            
+        
+
+        circle_marker_a9518fee665bf7f46c08216b40428f07.bindPopup(popup_a5270687f64ac060910acd881a41e580)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_05bf19d3862f06c778019c360881f8b6 = L.circleMarker(
+                [14.48084892, -60.86118429],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_dcbf306c19c92581593dbafbb156b21f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acae63a653e0c9874c23626355f87ec6 = $(`<div id="html_acae63a653e0c9874c23626355f87ec6" style="width: 100.0%; height: 100.0%;">Le Marin - Fouquette</div>`)[0];
+                popup_dcbf306c19c92581593dbafbb156b21f.setContent(html_acae63a653e0c9874c23626355f87ec6);
+            
+        
+
+        circle_marker_05bf19d3862f06c778019c360881f8b6.bindPopup(popup_dcbf306c19c92581593dbafbb156b21f)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_cc1e4f85bc75adee65dc056d8ec09aca = L.circleMarker(
+                [14.48023153, -60.88200589],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_02f8d7c9639d7afae44ddcbfd2049865 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b2c8d9cb9ea281b621d8971278f2ebf = $(`<div id="html_2b2c8d9cb9ea281b621d8971278f2ebf" style="width: 100.0%; height: 100.0%;">Le Marin - Morne Rouge</div>`)[0];
+                popup_02f8d7c9639d7afae44ddcbfd2049865.setContent(html_2b2c8d9cb9ea281b621d8971278f2ebf);
+            
+        
+
+        circle_marker_cc1e4f85bc75adee65dc056d8ec09aca.bindPopup(popup_02f8d7c9639d7afae44ddcbfd2049865)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_2ed2da5464fb5ff2cc1d9e04e71204e7 = L.circleMarker(
+                [14.485503, -60.890694],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_06350ae885c36f090e81d567b56e29f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c584b8b289a04197a4229a824bed812a = $(`<div id="html_c584b8b289a04197a4229a824bed812a" style="width: 100.0%; height: 100.0%;">Le Marin - Saintonge</div>`)[0];
+                popup_06350ae885c36f090e81d567b56e29f1.setContent(html_c584b8b289a04197a4229a824bed812a);
+            
+        
+
+        circle_marker_2ed2da5464fb5ff2cc1d9e04e71204e7.bindPopup(popup_06350ae885c36f090e81d567b56e29f1)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_927e3173a926216c52fcc876e2b29381 = L.circleMarker(
+                [14.47051098, -60.8847948],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_c2ba646ff73efc5b63fca19015ce2d78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24ca9b60dbe6fe976d85a5f1634cc457 = $(`<div id="html_24ca9b60dbe6fe976d85a5f1634cc457" style="width: 100.0%; height: 100.0%;">Le Marin - Fond Clarisse</div>`)[0];
+                popup_c2ba646ff73efc5b63fca19015ce2d78.setContent(html_24ca9b60dbe6fe976d85a5f1634cc457);
+            
+        
+
+        circle_marker_927e3173a926216c52fcc876e2b29381.bindPopup(popup_c2ba646ff73efc5b63fca19015ce2d78)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_0e349dfd32362fa736842c62a042d968 = L.circleMarker(
+                [14.46331938, -60.89902342],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_198ec2be8b50487d0dce0c0ea117ae4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2447c8019cb36b3c4a84b993e89f3e49 = $(`<div id="html_2447c8019cb36b3c4a84b993e89f3e49" style="width: 100.0%; height: 100.0%;">Le Marin - Morne Gommier</div>`)[0];
+                popup_198ec2be8b50487d0dce0c0ea117ae4d.setContent(html_2447c8019cb36b3c4a84b993e89f3e49);
+            
+        
+
+        circle_marker_0e349dfd32362fa736842c62a042d968.bindPopup(popup_198ec2be8b50487d0dce0c0ea117ae4d)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_5bcd551c9b46f53403c2480d0ed7c341 = L.circleMarker(
+                [14.48698772, -60.84381495],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_7e2eec88e6eaa4a8e512b5d9b2a4eef5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5425072634cb0d8c59d0e8e65a5a0e3 = $(`<div id="html_a5425072634cb0d8c59d0e8e65a5a0e3" style="width: 100.0%; height: 100.0%;">Le Marin - Morne Flambeau</div>`)[0];
+                popup_7e2eec88e6eaa4a8e512b5d9b2a4eef5.setContent(html_a5425072634cb0d8c59d0e8e65a5a0e3);
+            
+        
+
+        circle_marker_5bcd551c9b46f53403c2480d0ed7c341.bindPopup(popup_7e2eec88e6eaa4a8e512b5d9b2a4eef5)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_42656c7dfd5a61365ebe3ae35390c384 = L.circleMarker(
+                [14.47812073, -60.83640413],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_a43c923fc15575259faf2c225d2dc1b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d1d09b82a1c5ebb909d2d6e955cd24e = $(`<div id="html_8d1d09b82a1c5ebb909d2d6e955cd24e" style="width: 100.0%; height: 100.0%;">Le Marin - Cap Macre</div>`)[0];
+                popup_a43c923fc15575259faf2c225d2dc1b3.setContent(html_8d1d09b82a1c5ebb909d2d6e955cd24e);
+            
+        
+
+        circle_marker_42656c7dfd5a61365ebe3ae35390c384.bindPopup(popup_a43c923fc15575259faf2c225d2dc1b3)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_4da595160334c0e03a2a0e64aa2a577f = L.circleMarker(
+                [14.47091651, -60.83500988],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_b7410c68c87bc84bcd19fe79401257fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c56ea8415b28b2c1b2b74ae489db47e = $(`<div id="html_6c56ea8415b28b2c1b2b74ae489db47e" style="width: 100.0%; height: 100.0%;">Sainte Anne - Cap Ferre</div>`)[0];
+                popup_b7410c68c87bc84bcd19fe79401257fa.setContent(html_6c56ea8415b28b2c1b2b74ae489db47e);
+            
+        
+
+        circle_marker_4da595160334c0e03a2a0e64aa2a577f.bindPopup(popup_b7410c68c87bc84bcd19fe79401257fa)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_f2ebf5c691e7d898b7a8719aef37d764 = L.circleMarker(
+                [14.46195038, -60.85939221],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_7504f616e6759274801ce4be1193bb06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f928ac56ab0cd804aedb0dca9a9a892 = $(`<div id="html_3f928ac56ab0cd804aedb0dca9a9a892" style="width: 100.0%; height: 100.0%;">Sainte Anne - Rd Pt Poirier</div>`)[0];
+                popup_7504f616e6759274801ce4be1193bb06.setContent(html_3f928ac56ab0cd804aedb0dca9a9a892);
+            
+        
+
+        circle_marker_f2ebf5c691e7d898b7a8719aef37d764.bindPopup(popup_7504f616e6759274801ce4be1193bb06)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_e610d1567094a3f43345fdef4a23bee1 = L.circleMarker(
+                [14.4603261, -60.84689083],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_1187bd299b48a5a53e49a9a9b002358a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_deca5f8e83726a4e2ae2ca755995ac01 = $(`<div id="html_deca5f8e83726a4e2ae2ca755995ac01" style="width: 100.0%; height: 100.0%;">Sainte Anne - Barriere La Croix</div>`)[0];
+                popup_1187bd299b48a5a53e49a9a9b002358a.setContent(html_deca5f8e83726a4e2ae2ca755995ac01);
+            
+        
+
+        circle_marker_e610d1567094a3f43345fdef4a23bee1.bindPopup(popup_1187bd299b48a5a53e49a9a9b002358a)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_9f6764ed58dcafc23dc56d137c79ae28 = L.circleMarker(
+                [14.44312721, -60.86555937],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_36e9847142e495bc12ba14ab185f7a61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dad7eb495542872e16ba382d69456b07 = $(`<div id="html_dad7eb495542872e16ba382d69456b07" style="width: 100.0%; height: 100.0%;">Sainte Anne - Barreto</div>`)[0];
+                popup_36e9847142e495bc12ba14ab185f7a61.setContent(html_dad7eb495542872e16ba382d69456b07);
+            
+        
+
+        circle_marker_9f6764ed58dcafc23dc56d137c79ae28.bindPopup(popup_36e9847142e495bc12ba14ab185f7a61)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_3e6ed0dec0c9b0500c8ce70a093cc3e1 = L.circleMarker(
+                [14.49666274, -60.90466086],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_5ea2d9d56d74829dec397d8c24eb7adf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77f0de810c0799292fbc1956aafaae50 = $(`<div id="html_77f0de810c0799292fbc1956aafaae50" style="width: 100.0%; height: 100.0%;">Riviere Pilote - Debat</div>`)[0];
+                popup_5ea2d9d56d74829dec397d8c24eb7adf.setContent(html_77f0de810c0799292fbc1956aafaae50);
+            
+        
+
+        circle_marker_3e6ed0dec0c9b0500c8ce70a093cc3e1.bindPopup(popup_5ea2d9d56d74829dec397d8c24eb7adf)
+        ;
+
+        
+    
+    
+            tile_layer_2967d28624cd5eb9bcf9374e6f3f09f4.addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+            var circle_marker_a6f2eba32f24fd7a8d3dbd14cdc5a33a = L.circleMarker(
+                [14.49569708, -60.91182537],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_2d3f56c00f36568201193b3b8f701f47);
+        
+    
+        var popup_46119eb8420fce42645c6442144395b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_652a683169cde40b30efbf876e517c01 = $(`<div id="html_652a683169cde40b30efbf876e517c01" style="width: 100.0%; height: 100.0%;">Riviere Pilote - Coulange</div>`)[0];
+                popup_46119eb8420fce42645c6442144395b2.setContent(html_652a683169cde40b30efbf876e517c01);
+            
+        
+
+        circle_marker_a6f2eba32f24fd7a8d3dbd14cdc5a33a.bindPopup(popup_46119eb8420fce42645c6442144395b2)
+        ;
+
+        
+    
+</script>
+</html>
